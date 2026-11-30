@@ -42,14 +42,14 @@
         "Bugku": 29,
         "CTFHub": 52,
         "Pikachu": 42,
-        "SQLi-Labs": 0,
+        "SQLi-Labs": 2,
         "Upload-Labs": 0,
         "DVWA": 0,
         "Burp-Labs": 0,
         "RCE-Labs": 1,
         "单点靶场": 0
       },
-      "total": 124
+      "total": 126
     },
     {
       "name": "何芊宏",
@@ -93,14 +93,14 @@
         "Bugku": 30,
         "CTFHub": 50,
         "Pikachu": 39,
-        "SQLi-Labs": 8,
+        "SQLi-Labs": 9,
         "Upload-Labs": 0,
         "DVWA": 0,
         "Burp-Labs": 0,
         "RCE-Labs": 0,
         "单点靶场": 0
       },
-      "total": 127
+      "total": 128
     },
     {
       "name": "李梦涵",
@@ -205,5 +205,5 @@
       "total": 76
     }
   ],
-  "last_updated": "2026-11-29 07:00:11"
+  "last_updated": "2026-11-30 07:48:47"
 }
