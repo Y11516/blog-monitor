@@ -110,14 +110,14 @@
         "Bugku": 34,
         "CTFHub": 50,
         "Pikachu": 42,
-        "SQLi-Labs": 46,
+        "SQLi-Labs": 56,
         "Upload-Labs": 0,
         "DVWA": 0,
         "Burp-Labs": 0,
         "RCE-Labs": 3,
         "单点靶场": 0
       },
-      "total": 175
+      "total": 185
     },
     {
       "name": "刘欣赢",
@@ -205,5 +205,5 @@
       "total": 76
     }
   ],
-  "last_updated": "2026-12-01 15:43:32"
+  "last_updated": "2026-12-02 21:17:39"
 }
