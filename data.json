@@ -93,14 +93,14 @@
         "Bugku": 30,
         "CTFHub": 50,
         "Pikachu": 39,
-        "SQLi-Labs": 9,
+        "SQLi-Labs": 14,
         "Upload-Labs": 0,
         "DVWA": 0,
         "Burp-Labs": 0,
         "RCE-Labs": 0,
         "单点靶场": 0
       },
-      "total": 128
+      "total": 133
     },
     {
       "name": "李梦涵",
@@ -110,14 +110,14 @@
         "Bugku": 34,
         "CTFHub": 50,
         "Pikachu": 42,
-        "SQLi-Labs": 56,
+        "SQLi-Labs": 71,
         "Upload-Labs": 0,
         "DVWA": 0,
         "Burp-Labs": 0,
         "RCE-Labs": 3,
         "单点靶场": 0
       },
-      "total": 185
+      "total": 200
     },
     {
       "name": "刘欣赢",
@@ -127,14 +127,14 @@
         "Bugku": 31,
         "CTFHub": 51,
         "Pikachu": 44,
-        "SQLi-Labs": 23,
+        "SQLi-Labs": 30,
         "Upload-Labs": 0,
         "DVWA": 0,
         "Burp-Labs": 0,
         "RCE-Labs": 0,
         "单点靶场": 0
       },
-      "total": 149
+      "total": 156
     },
     {
       "name": "刘家怡",
@@ -205,5 +205,5 @@
       "total": 76
     }
   ],
-  "last_updated": "2026-12-02 21:17:39"
+  "last_updated": "2026-12-04 00:51:51"
 }
