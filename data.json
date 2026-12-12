@@ -111,13 +111,13 @@
         "CTFHub": 50,
         "Pikachu": 42,
         "SQLi-Labs": 71,
-        "Upload-Labs": 3,
+        "Upload-Labs": 11,
         "DVWA": 0,
         "Burp-Labs": 0,
         "RCE-Labs": 3,
         "单点靶场": 0
       },
-      "total": 203
+      "total": 211
     },
     {
       "name": "刘欣赢",
@@ -145,13 +145,13 @@
         "CTFHub": 51,
         "Pikachu": 47,
         "SQLi-Labs": 69,
-        "Upload-Labs": 0,
+        "Upload-Labs": 1,
         "DVWA": 0,
         "Burp-Labs": 0,
         "RCE-Labs": 0,
         "单点靶场": 0
       },
-      "total": 197
+      "total": 198
     },
     {
       "name": "佟奕轩",
@@ -205,5 +205,5 @@
       "total": 84
     }
   ],
-  "last_updated": "2026-12-11 14:46:56"
+  "last_updated": "2026-12-12 14:35:18"
 }
