@@ -111,13 +111,13 @@
         "CTFHub": 50,
         "Pikachu": 42,
         "SQLi-Labs": 71,
-        "Upload-Labs": 11,
+        "Upload-Labs": 22,
         "DVWA": 0,
         "Burp-Labs": 0,
         "RCE-Labs": 3,
         "单点靶场": 0
       },
-      "total": 211
+      "total": 222
     },
     {
       "name": "刘欣赢",
@@ -205,5 +205,5 @@
       "total": 84
     }
   ],
-  "last_updated": "2026-12-22 06:26:49"
+  "last_updated": "2026-12-23 05:45:29"
 }
